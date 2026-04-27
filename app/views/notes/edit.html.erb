@@ -1,0 +1,15 @@
+<h1 class="text-2xl font-bold">Edit Note</h1>
+
+<%= form_with model: @note do |f| %>
+  <div>
+    <%= f.label :title %>
+    <%= f.text_field :title, class: "border p-2 w-full" %>
+  </div>
+
+  <div>
+    <%= f.label :content %>
+    <%= f.text_area :content, class: "border p-2 w-full" %>
+  </div>
+
+  <%= f.submit "Update", class: "bg-blue-500 text-white px-4 py-2 mt-2" %>
+<% end %>
